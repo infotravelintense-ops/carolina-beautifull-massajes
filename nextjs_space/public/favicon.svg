@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D4AF37;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#F4D03F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C9A227;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <path d="M 65 80 Q 65 65 75 60 Q 85 55 95 65 L 95 120 Q 95 130 105 135 Q 115 140 125 130 L 125 90 Q 125 75 135 70 Q 145 65 155 75 L 155 140 Q 155 160 145 170 Q 135 180 120 180 Q 105 180 95 170 L 95 190 Q 95 200 85 200 Q 75 200 75 190 L 75 80 Q 75 70 65 70 Q 55 70 55 80 L 55 190 Q 55 205 65 210" fill="url(#goldGrad)" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 160 100 Q 160 85 170 80 Q 180 75 190 85 Q 195 90 195 100 L 195 160 Q 195 175 185 180 Q 175 185 165 175 Q 160 170 160 160 Z M 175 95 Q 170 95 170 100 L 170 160 Q 170 165 175 165 Q 180 165 180 160 L 180 100 Q 180 95 175 95 Z" fill="url(#goldGrad)" stroke="url(#goldGrad)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 50 75 Q 50 60 60 55 Q 70 50 80 60 L 80 85 Q 90 75 100 75 Q 115 75 120 90 L 120 125 Q 130 115 140 115 Q 155 115 160 130 L 160 165 Q 160 180 150 185 Q 140 190 130 180 Q 125 175 125 165 L 125 135 Q 125 125 120 125 Q 115 125 115 135 L 115 175 Q 115 190 105 195 Q 95 200 85 190 Q 80 185 80 175 L 80 105 Q 80 95 75 95 Q 70 95 70 105 L 70 185 Q 70 200 60 205" fill="url(#goldGrad)"/>
+</svg>
